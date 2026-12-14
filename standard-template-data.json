@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-11-24T07:10:11.935738782Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-14T01:41:19.481402699Z",
     "templateType": "trip_b",
     "propertyId": "9322a628-ed4e-4035-bebe-ee2df50e208d",
     "homepageId": "01a1b38c-42c8-70ae-93ca-763b50f6ce03"
@@ -1568,7 +1568,7 @@
                 "description": ""
               },
               "closing": {
-                "title": "바다에 머무르다",
+                "title": "STAY SEA",
                 "images": [
                   {
                     "id": "01a1b38c-7ae3-7def-a9a0-85f86e3aa430",
